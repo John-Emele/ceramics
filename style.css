@@ -1,0 +1,693 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'tahoma';
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    max-width: 1600px;
+    padding: 0px 10px;
+}
+
+.logo-img {
+    width: 100px;
+}
+
+.navigation-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 18px;
+    color: #333333;
+}
+
+.nav-menu li a:hover {
+    color: #944a4a;
+}
+
+.nav-cart {
+    width: 40px;
+}
+
+.nav-hamburger img {
+    width: 40px;
+}
+
+.nav-hamburger {
+    display: none;
+}
+
+.banner-container {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45)), url(Images/main.webp);
+    background-position: center right;
+    background-size: cover;
+    min-height: 600px;
+    display: flex;
+}
+
+.banner-content {
+    width: 60%;
+    margin: auto;
+    /* padding: 150px 0px; */
+    text-align: center;
+    min-width: 700px;
+}
+
+.banner-content h1 {
+    font-size: 70px;
+    color: white;
+    margin-bottom: 30px;
+
+}
+
+.banner-content p {
+    font-size: 30px;
+    color: white;
+    line-height: 1.1;
+    font-family: 'calibri';
+    margin-bottom: 40px;
+}
+
+.banner-content button,
+.collection-1 button,
+.workshop-col2 button {
+    padding: 20px 55px;
+    text-transform: uppercase;
+    background-color: #944a4a;
+    color: white;
+    border: none;
+    /* width: 40%; */
+    margin: auto;
+    /* /* margin-left: 150px */
+    cursor: pointer;
+}
+
+.banner-content button,
+.collection-1 button,
+.workshop-col2 button:hover {
+    background-color: #944a46;
+}
+
+.section-bestsellers {
+    padding-top: 150px;
+}
+
+.header {
+    text-align: center;
+    font-size: 35px;
+}
+
+.bestsellers-content {
+    display: grid;
+    margin-top: 40px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    overflow: hidden;
+}
+
+.bestsellers-box img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.bestsellers-box p {
+    font-size: 15px;
+    color: #333333;
+    margin: 10px 0px;
+}
+
+.bestsellers-box img:hover {
+    transform: scale(1.1);
+}
+
+.collection-content {
+    display: grid;
+    gap: 60px;
+    align-items: center;
+    grid-template-columns: 2fr 3fr;
+    padding: 100px 30px;
+}
+
+.section-collection {
+    background-color: #33333315;
+    margin-top: 100px;
+}
+
+.collection-1 h2 {
+    font-size: 50px;
+}
+
+.collection-1 p {
+    line-height: 1.5;
+    font-size: 17.5px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.collection-2 {
+    display: grid;
+    gap: 20px;
+    grid-template-areas:
+        "first third"
+        "second third"
+    ;
+}
+
+.collection-2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.col-img3 {
+    grid-area: first;
+}
+
+.col-img2 {
+    grid-area: second;
+}
+
+.col-img3 {
+    grid-area: third;
+}
+
+.workshop-col1 {
+    width: 50%;
+    margin: auto;
+    height: 550px;
+}
+
+.workshop-col2 {
+    width: 45%;
+    margin: auto;
+}
+
+.workshop-col3 {
+    width: 50%;
+    margin: auto;
+    height: 550px;
+    display: none;
+}
+
+.workshop-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+    padding-top: 100px;
+}
+
+.workshop-img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.workshop-col2 h1 {
+    font-size: 45px;
+    color: black;
+    padding-bottom: 40px;
+}
+
+.workshop-col2 p {
+    line-height: 1.3;
+    font-family: 'calibri';
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.our-Employees {
+    background-color: #33333315;
+    padding: 150px 15px;
+    margin-top: 100px;
+}
+
+.Employees-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+    width: 100%;
+}
+
+.our-Employees h1 {
+    font-size: 45px;
+    margin-bottom: 100px;
+    text-align: center;
+    color: #444;
+}
+
+.employee-box {
+    width: 33.3%;
+    margin: auto;
+    text-align: center;
+}
+
+.employee-box h3 {
+    font-family: "calibri";
+    font-size: 28px;
+    color: #444;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.employee-box p {
+    line-height: 1.3;
+    font-size: 19px;
+    color: #333;
+    font-family: "calibri";
+}
+
+.employee-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.pot-display {
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 20px;
+    width: 100%;
+    margin: auto;
+    height: 600px;
+    margin-top: 100px;
+    margin-bottom: 150px;
+}
+
+.pot-col1 {
+    width: 50%;
+    height: 100%;
+    margin: auto;
+}
+
+.pot-col2 {
+    width: 50%;
+    height: 100%;
+    margin: auto;
+}
+
+.col2-bottom {
+    display: flex;
+    height: 50%;
+    padding-top: 10px;
+    width: 100%;
+    margin: auto;
+}
+
+.col2-top {
+    height: 50%;
+    padding-bottom: 10px;
+    width: 100%;
+}
+
+.first-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.second-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.third-img {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    padding-right: 10px;
+}
+
+.forth-img {
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    padding-left: 10px;
+}
+
+.pot-col3{
+    width: 50%;
+    height: 100%;
+    margin: auto;
+    display: none;
+}
+.pot-col3 img{
+    width: 100%;
+    height: 32.3% ;
+    margin-bottom: 5px;
+}
+/* .pot-col3-img1{
+    padding-bottom: 10px;
+}
+.pot-col3-img2{
+    padding-bottom:10px;
+}
+.pot-col3-img3{
+   padding-bottom: 6px;
+} */
+.ourstory {
+    background-image: linear-gradient(to right, rgba(59, 56, 56, 0.5), rgba(0, 0, 0, 0.55)), url(Images/cup.webp);
+    background-position: right center;
+    background-size: cover;
+    padding: 250px 30px;
+    background-attachment: fixed;
+    max-height: 800px;
+}
+
+.ourstory-content {
+    width: 50%;
+    margin: auto;
+}
+
+.ourstory-content h1 {
+    font-size: 55px;
+    color: white;
+    margin-bottom: 10px;
+    font-family: 'arial';
+}
+
+.ourstory-content p {
+    line-height: 1.2;
+    color: white;
+    font-size: 21px;
+    font-family: 'calibri';
+}
+
+.footer {
+    background-color: #1a1919;
+    padding: 40px;
+}
+
+.footer-list-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.footer-list {
+    list-style: none;
+}
+
+.footer li {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.socials {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.social-img {
+    width: 25px;
+}
+
+.social-img:hover {
+    opacity: .4
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* tablet screen */
+ @media(max-width:769px) {
+    .container {
+        width: 100%;
+    }
+
+    .banner-content {
+        min-width: 300px;
+        width: 85%;
+    }
+
+    .banner-content p {
+        font-size: 24px;
+    }
+
+    .bestsellers-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .collection-content {
+        grid-template-columns: 1fr;
+    }
+
+    .workshop-content {
+
+        gap: 40px;
+
+    }
+
+    .our-Employees {
+
+        padding: 150px 0px;
+
+    }
+
+    .Employees-content {
+
+
+        gap: 40px;
+
+    }
+
+    .employee-box h3 {
+
+        margin-bottom: 5px;
+        margin-top: 20px;
+    }
+
+    .ourstory-content {
+        width: 50%;
+    }
+
+    .footer {
+        padding: 30px 0px;
+    }
+
+    .footer-list li {
+        font-size: 17px;
+    }
+
+    .social-list {
+        display: none;
+    }
+
+    .pot-col1 {
+        width: 40%;
+    }
+
+    .pot-col2 {
+        width: 60%;
+    }
+}
+
+
+/* mobile screen */
+@media(max-width:426px) {
+    .nav-link {
+        display: none;
+    }
+
+    .nav-hamburger {
+        display: block;
+    }
+
+    .nav-menu {
+        gap: 20px
+    }
+
+    .navigation-content {
+        height: 60px;
+    }
+
+    .banner-content p {
+        font-size: 15px;
+        line-height: 1.0;
+    }
+
+    .banner-container {
+        min-height: 700px;
+
+    }
+
+    .logo-img {
+        width: 70px;
+    }
+
+    .banner-content {
+        width: 90%;
+        text-align: center;
+    }
+
+    .banner-content h1 {
+        font-size: 58px;
+    }
+
+    .banner-content p {
+        font-size: 25px;
+    }
+
+    .bestsellers-content {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 15px;
+    }
+
+    .collection-2 {
+        grid-template-areas:
+            "first "
+            "second"
+            "third"
+        ;
+    }
+
+    .workshop-content {
+        display: block;
+        gap: 40px;
+    }
+
+    .workshop-col1 {
+        display: none;
+    }
+
+    .workshop-col3 {
+        display: block;
+        margin-top: 50px;
+        width: 90%;
+    }
+
+    .workshop-img {
+        height: 400px;
+        object-fit: cover;
+
+    }
+
+    .workshop-col2 {
+        width: 90%;
+        text-align: center;
+    }
+
+    .workshop-col2 h1 {
+        font-size: 35px;
+    }
+
+    .Employees-content {
+        display: block;
+
+        width: 100%;
+    }
+
+    .employee-box {
+        width: 75%;
+        margin-bottom: 40px;
+    }
+
+    .our-Employees {
+        padding-top: 80px;
+        padding-bottom: 100px;
+    }
+
+    .our-Employees h1 {
+        font-size: 33px;
+        margin-bottom: 50px;
+    }
+    .col2-bottom {
+    display: block;
+    height: 50%;
+    padding-top: 10px;
+    width: 100%;
+    margin: auto;
+}
+.ourstory{
+    padding: 80px 0px;
+    background-attachment: scroll;
+}
+    .ourstory-content {
+        width: 90%;
+        text-align: center;
+        margin: auto;
+    }
+    
+.ourstory-content h1{
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.ourstory-content p{
+    font-size: 18px;
+}
+.footer-list-container {
+    display: block;
+    text-align: center;
+    gap: 50px;
+}
+.pot-col3{
+    display: block;
+}
+.pot-col3-img{
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+.pot-col2{
+    display: none;
+}
+.pot-display{
+    gap: 5px;
+}
+} 
+
+/* laptop screen at 1500px and above */
+@media(min-width:1500px) {
+    .container {
+        width: 80%;
+    }
+} 
+
+/* laptop screen at 1800px and above */
+@media(min-width:1800px) {
+    .container {
+        width: 60%;
+
+    }
+}
